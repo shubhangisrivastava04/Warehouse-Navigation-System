@@ -1,0 +1,8 @@
+warehouse_nav_ws/build/
+warehouse_nav_ws/install/
+warehouse_nav_ws/log/
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
